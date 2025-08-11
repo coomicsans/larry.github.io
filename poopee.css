@@ -1,0 +1,160 @@
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    background-color: #000000;
+}
+
+
+header {
+    background-color: #e11414;
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+}
+.logo img{
+    width:100px;
+    height: 100px;
+    border-radius: 100px;
+}
+nav a {
+    color: rgb(0, 0, 0);
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-style: "Times New Roman" sans-serif;
+    font-weight: 600;
+}
+
+
+.hero {
+    background-color: #000000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 100px;
+}
+.hero-text {
+    max-width: 500px;
+}
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+.hero-text p {
+    font-size: 18px;
+    color: #d1d5db;
+}
+.btn {
+    background-color: #e11414;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.image {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: end;
+    
+}
+
+.info {
+    padding: 50px 100px;
+    text-align: center;
+    background-color: #313131;
+}
+.info h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+.info-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    
+}
+.card {
+    max-width: 150px;
+    text-align: center;
+}
+.box {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #060606;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    background-size: cover;
+    background-position: center;
+}
+
+.box1 { background-image: url("268.png"); }
+.box2 { background-image: url("268.png"); }
+.box3 { background-image: url("268.png"); }
+.box4 { background-image: url("268.png"); }
+
+.imag{
+    width: 150px;
+    height: 150px;
+}
+.card p {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+
+.quote {
+    background-color:#e11414;
+    padding: 60px 200px;
+    font-size: 24px;
+    font-style: italic;
+    font-weight:bold;
+    color: #1f2937;
+}
+.quote span {
+    display: block;
+    text-align: right;
+    font-style: normal;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+
+.cta {
+    background-color: #313131;
+    margin: 60px 100px;
+    padding: 30px 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.cta-text {
+    font-size: 18px;
+}
+.cta-text small {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+.cta .btn {
+    border: 2px solid white;
+    background-color: transparent;
+}
+
+
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
